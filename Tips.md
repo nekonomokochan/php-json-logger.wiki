@@ -21,3 +21,8 @@ env:
   global:
     secure: "Write the result of `travis encrypt`."
 ```
+
+### links
+- [LaravelでMonologを使って、SlackにERROR通知する](https://qiita.com/bumptakayuki/items/f6a311bea5bf560b6b86)
+- [MonologのSlackHandlerに、サーバー情報および実行時の環境情報（$_SERVERの各情報）を出力させるには](https://qiita.com/imunew/items/4255b683b56f7d36707e)
+- [Travis CIのslack通知のtokenを暗号化](https://christina04.hatenablog.com/entry/2018/02/09/090753)
